@@ -1,0 +1,92 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-deep: #0b0d14;
+  --bg-panel: #141824;
+  --border-glow: #ff6b2b;
+  --text-main: #f3f4f8;
+  --text-muted: #8b93a7;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(circle at center, #181c2b 0%, var(--bg-deep) 75%);
+  color: var(--text-main);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arcade-shell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  max-width: 100vw;
+  max-height: 100vh;
+  padding: 12px;
+}
+
+.arcade-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px;
+}
+
+.arcade-header h1 {
+  font-size: 1.15rem;
+  letter-spacing: 0.16em;
+  font-weight: 800;
+  color: #ff8c42;
+  text-shadow: 0 0 12px rgba(255, 107, 43, 0.45);
+}
+
+.badge {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(255, 107, 43, 0.14);
+  border: 1px solid rgba(255, 107, 43, 0.45);
+  color: #ffb088;
+}
+
+.canvas-frame {
+  position: relative;
+  border: 2px solid rgba(255, 107, 43, 0.6);
+  border-radius: 8px;
+  box-shadow:
+    0 0 28px rgba(255, 107, 43, 0.18),
+    inset 0 0 16px rgba(0, 0, 0, 0.65);
+  background: #07090f;
+  overflow: hidden;
+}
+
+#gameCanvas {
+  display: block;
+  width: min(960px, 94vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  cursor: crosshair;
+}
+
+.arcade-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
